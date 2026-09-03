@@ -3,22 +3,16 @@
   <img src="photo.jpg" alt="Photo de Thomas Adouko" class="photo" />
 
   <h1>{{ nom }}</h1>
-
   <h2>{{ titre }}</h2>
-
   <p class="bio">{{ bio }}</p>
 
-  <a href="https://github.com/Thoms225" target="_blank" class="lien-github">
-    Voir mon GitHub
-  </a>
-
-  <div class="competences">
+  <div class="section-skills">
     <h3>Compétences clés</h3>
-    <ul>
-      <li>Blockchain & Solidity</li>
-      <li>Conformité FinTech</li>
-      <li>Angular · React · JavaScript</li>
-    </ul>
+
+    @for (skill of skills; track skill.nom) {
+    <app-skill-card [nom]="skill.nom" [niveau]="skill.niveau" />
+    }
+
   </div>
 
 </div>
