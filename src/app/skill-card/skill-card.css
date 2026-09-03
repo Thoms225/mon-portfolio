@@ -1,0 +1,23 @@
+.skill-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid #6366f1;
+    border-radius: 10px;
+    padding: 0.7rem 1.2rem;
+    margin-bottom: 0.6rem;
+    width: 100%;
+    max-width: 420px;
+}
+
+.nom {
+    color: #f1f5f9;
+    font-weight: 500;
+}
+
+.niveau {
+    color: #6366f1;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
